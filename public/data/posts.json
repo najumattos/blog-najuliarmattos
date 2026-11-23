@@ -5,7 +5,8 @@
     "dataPostagem": "2026-05-06",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST0880.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST0880.md"
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST0880.md",
+    "categorias":["Engenharia de Software", "Inteligência Artificial"]
   },
   {
     "id": "1",
@@ -13,7 +14,8 @@
     "dataPostagem": "2026-04-30",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST01.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST01.md"
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST01.md",
+    "categorias":["Arquitetura de Software", "Design de Software"]
   },
   {
     "id": "2",
@@ -21,7 +23,8 @@
     "dataPostagem": "2026-04-19",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST02.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST02.md"
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST02.md",
+    "categorias":["Git", "DevOps", "Segurança da Informação"]
   },
   {
     "id": "3",
@@ -29,7 +32,8 @@
     "dataPostagem": "2026-04-13",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST03.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST03.md"
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST03.md",
+    "categorias":["APIs", "Desenvolvimento Web", "Banco de Dados"]
   },
   {
     "id": "4",
@@ -37,7 +41,8 @@
     "dataPostagem": "2026-04-17",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST04.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST04.md"
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST04.md",
+    "categorias":["Segurança da Informação", "Privacidade", "LGPD"]
   },
   {
     "id": "5",
@@ -45,7 +50,8 @@
     "dataPostagem": "2026-04-18",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST05.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST05.md"
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST05.md",
+    "categorias":["Segurança da Informação", "Privacidade", "Resposta a Incidentes"]
   },
   {
     "id": "6",
@@ -53,7 +59,8 @@
     "dataPostagem": "2026-04-04",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST06.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST06.md"
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST06.md",
+    "categorias":["Desenvolvimento Mobile", "Linguagens de Programação"]
   },
   {
     "id": "7",
@@ -61,7 +68,8 @@
     "dataPostagem": "2026-04-05",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST07.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST07.md"
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST07.md",
+    "categorias":["Desenvolvimento Mobile", "Tecnologias", "PWA"]
   },
   {
     "id": "8",
@@ -69,7 +77,8 @@
     "dataPostagem": "2026-04-29",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST08.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST08.md"
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST08.md",
+    "categorias":["UX", "Usabilidade", "Design de Interfaces"]
   },
   {
     "id": "9",
@@ -77,7 +86,8 @@
     "dataPostagem": "2026-02-19",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST09.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST09.md"
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST09.md",
+    "categorias":["Segurança da Informação", "Cibersegurança", "Inteligência Artificial"]
   },
   {
     "id": "10",
@@ -85,7 +95,8 @@
     "dataPostagem": "2025-02-19",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST10.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/Estudos-Teoricos/blob/main/old/GitGithub.pdf"
+    "caminhoArquivoGithub":"https://github.com/najumattos/Estudos-Teoricos/blob/main/old/GitGithub.pdf",
+    "categorias":["Git", "Controle de Versão"]
   },
   {
     "id": "11",
@@ -93,7 +104,8 @@
     "dataPostagem": "2026-05-12",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST11.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST11.md"
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST11.md",
+    "categorias":["Engenharia de Software", "Boas Práticas", "SOLID"]
    },
    {
      "id": "12",
@@ -101,7 +113,8 @@
     "dataPostagem": "2026-05-01",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST12.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST12.md"
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST12.md",
+    "categorias":["Redes de Computadores", "Protocolos", "Modelo OSI"]
    },
    {
      "id": "13",
@@ -109,7 +122,8 @@
     "dataPostagem": "2025-05-01",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST13.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST13.md"
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST13.md",
+    "categorias":["Metodologias Ágeis", "Scrum", "Gestão de Projetos"]
    },
    {
     "id": "14",
@@ -117,7 +131,8 @@
     "dataPostagem": "2026-05-29",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST14.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST14.md"
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST14.md",
+    "categorias":["Programação", "Tratamento de Erros", "Boas Práticas"]
    },
    {
     "id": "15",
@@ -125,7 +140,8 @@
     "dataPostagem": "2026-06-02",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST15.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST15.md"
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST15.md",
+    "categorias":["DevOps", "Integração Contínua", "Testes de Software"]
    },
    {
     "id": "16",
@@ -133,7 +149,8 @@
     "dataPostagem": "2026-07-25",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST16.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST16.md"
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST16.md",
+    "categorias":["Inteligência Artificial", "Fundamentos de IA"]
    },
    {
     "id": "17",
@@ -141,7 +158,8 @@
     "dataPostagem": "2026-07-26",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST17.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST17.md"
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST17.md",
+    "categorias":["Inteligência Artificial", "Machine Learning", "Aprendizado de Máquina"]
    },
    {
     "id": "18",
@@ -149,7 +167,8 @@
     "dataPostagem": "2026-08-02",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST18.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST18.md"
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST18.md",
+    "categorias":["Pensamento Computacional", "Resolução de Problemas", "Inteligência Artificial"]
    },
    {
     "id": "19",
@@ -157,7 +176,8 @@
     "dataPostagem": "2026-08-23",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST19.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST19.md"
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST19.md",
+    "categorias":["Inteligência Artificial", "Carreira", "Mercado de Trabalho"]
    },
    {
     "id": "20",
@@ -165,6 +185,7 @@
     "dataPostagem": "2026-10-09",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "posts/POST20.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST20.md"
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST20.md",
+    "categorias":["Pensamento Algorítmico", "Engenharia de Software", "Inteligência Artificial"]
    }
 ]

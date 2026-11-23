@@ -58,6 +58,8 @@ export const useBlogPosts = () => {
       const response = await fetch(`/${post.caminhoArquivoMd}`);
       if (!response.ok) throw new Error('Erro ao carregar conteúdo do post');
 
+     
+
       const markdown = await response.text();
       setSelectedPost(post);
       setMarkdownContent(markdown);

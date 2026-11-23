@@ -1,4 +1,6 @@
+import { useMemo, useState } from 'react';
 import PostList from '../../components/PostList';
+import CategoryFilter from '../../components/CategoryFilter';
 import './BlogListView.css';
 import ScrollToTopButton from '../../components/ScrollToTopButton';
 /**
@@ -13,6 +15,17 @@ export function BlogListView({
   error, 
   onSelectPost 
 }) {
+  const [selectedCategory, setSelectedCategory] = useState('');
+
+  const categories = useMemo(
+    () => [...new Set(posts.flatMap((post) => Array.isArray(post.categorias) ? post.categorias : []))].sort((a, b) => a.localeCompare(b, 'pt-BR')),
+    [posts],
+  );
+
+  const filteredPosts = selectedCategory
+    ? posts.filter((post) => post.categorias?.includes(selectedCategory))
+    : posts;
+
   if (loading) {
     return (
       <div className="blog-list-container">
@@ -51,7 +64,16 @@ export function BlogListView({
         <p>Artigos sobre desenvolvimento de software e boas práticas de programação</p>
       </div>
 
-      <PostList posts={posts} onSelectPost={onSelectPost} />
+      <CategoryFilter
+        categories={categories}
+        selectedCategory={selectedCategory}
+        onSelectCategory={setSelectedCategory}
+      />
+      {filteredPosts.length > 0 ? (
+        <PostList posts={filteredPosts} onSelectPost={onSelectPost} />
+      ) : (
+        <div className="empty">Nenhum artigo encontrado nesta categoria.</div>
+      )}
       <ScrollToTopButton/>
     </div>
   );

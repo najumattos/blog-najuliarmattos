@@ -46,6 +46,13 @@ export function BlogPostDetailView({ post, content, error }) {
               <span>Visualizar no Github</span>
             )}
           </div>
+          {Array.isArray(post.categorias) && post.categorias.length > 0 && (
+            <div className="meta-item" aria-label="Categorias">
+              {post.categorias.map((categoria) => (
+                <span key={categoria}> #{categoria}</span>
+              ))}
+            </div>
+          )}
         </div>
       </header>
 
