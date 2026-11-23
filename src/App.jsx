@@ -4,6 +4,7 @@ import { Navbar } from './components/Navbar';
 import Contato from './screens/Contato';
 import Sobre from './screens/Sobre';
 import { BlogContainer } from './screens/Blog/BlogContainer';
+import { BooksContainer } from './screens/Livros/BooksContainer';
 
 function App() {
   return (
@@ -17,6 +18,9 @@ function App() {
             <Route path="/contato" element={<Contato />} />
             <Route path="/sobre" element={<Sobre />} />
             <Route path="/post/:postId" element={<BlogContainer />} />
+            <Route path="/livros" element={<BooksContainer />} />
+            <Route path="/livros/:bookId" element={<BooksContainer />} />
+            <Route path="/livros/:bookId/:recordId" element={<BooksContainer />} />
           </Routes>
         </section>
       </div>

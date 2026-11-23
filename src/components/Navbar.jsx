@@ -11,6 +11,7 @@ import './Navbar.css';
 export function Navbar({ links }) {
   const defaultLinks = [
     { to: '/artigos', label: '{ Artigos' },
+    { to: '/livros', label: ' Livros' },
     { to: '/contato', label: ' Contato' },
     { to: '/sobre', label: ' Sobre }' },
   ];

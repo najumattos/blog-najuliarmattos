@@ -1,4 +1,4 @@
-.post-list {
+.entry-list {
   list-style: none;
   margin: 0;
   padding: 0;
@@ -7,11 +7,11 @@
   border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.post-list-item {
+.entry-list-item {
   border-bottom: 1px solid rgba(255, 255, 255, 0.08);
 }
 
-.post-list-link {
+.entry-list-link {
   width: 100%;
   display: flex;
   align-items: center;
@@ -25,25 +25,29 @@
   cursor: pointer;
 }
 
-.post-list-link:hover .post-list-title,
-.post-list-link:focus-visible .post-list-title {
+.entry-list-static {
+  cursor: default;
+}
+
+.entry-list-link:hover .entry-list-title,
+.entry-list-link:focus-visible .entry-list-title {
   color: #93c5fd;
 }
 
-.post-list-link:focus-visible {
+.entry-list-link:focus-visible {
   outline: 2px solid rgba(147, 197, 253, 0.45);
   outline-offset: 4px;
   border-radius: 8px;
 }
 
-.post-list-main {
+.entry-list-main {
   min-width: 0;
   display: flex;
   flex-direction: column;
   gap: 0.2rem;
 }
 
-.post-list-title {
+.entry-list-title {
   margin: 0;
   font-size: 1rem;
   line-height: 1.35;
@@ -51,7 +55,7 @@
   color: #f8fafc;
 }
 
-.post-list-meta {
+.entry-list-meta {
   display: flex;
   flex-wrap: wrap;
   gap: 0.4rem 0.75rem;
@@ -59,14 +63,14 @@
   color: rgba(226, 232, 240, 0.72);
 }
 
-.post-list-meta-item {
+.entry-list-meta-item {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
   white-space: nowrap;
 }
 
-.post-list-arrow {
+.entry-list-arrow {
   flex: 0 0 auto;
   color: rgba(226, 232, 240, 0.45);
   font-size: 1.1rem;
@@ -74,13 +78,13 @@
 }
 
 @media (max-width: 640px) {
-  .post-list-link {
+  .entry-list-link {
     align-items: flex-start;
     flex-direction: column;
     padding: 0.6rem 0;
   }
 
-  .post-list-arrow {
+  .entry-list-arrow {
     display: none;
   }
 }

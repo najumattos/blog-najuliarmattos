@@ -1,191 +1,232 @@
 [  
     {
     "id": "0880",
+    "exibirNoSite": true,
     "titulo": "Programador <---> Engenheiro de Software",
     "dataPostagem": "2026-05-06",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST0880.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST0880.md",
+    "caminhoArquivoMd": "data/posts/POST0880.md",
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST0880.md",
     "categorias":["Engenharia de Software", "Inteligência Artificial"]
   },
   {
     "id": "1",
+
+    "exibirNoSite": true,
     "titulo": "MVC X DDD: Arquiteturas de Software e Metodologias de Design",
     "dataPostagem": "2026-04-30",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST01.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST01.md",
+    "caminhoArquivoMd": "data/posts/POST01.md",
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST01.md",
     "categorias":["Arquitetura de Software", "Design de Software"]
   },
   {
     "id": "2",
+
+    "exibirNoSite": true,
     "titulo": "Plataformas de hospedagem de código-fonte voltadas para empresas",
     "dataPostagem": "2026-04-19",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST02.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST02.md",
+    "caminhoArquivoMd": "data/posts/POST02.md",
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST02.md",
     "categorias":["Git", "DevOps", "Segurança da Informação"]
   },
   {
     "id": "3",
+
+    "exibirNoSite": true,
     "titulo": "Principais Conceitos Comunicação Cliente/API/Banco de Dados",
     "dataPostagem": "2026-04-13",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST03.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST03.md",
+    "caminhoArquivoMd": "data/posts/POST03.md",
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST03.md",
     "categorias":["APIs", "Desenvolvimento Web", "Banco de Dados"]
   },
   {
     "id": "4",
+
+    "exibirNoSite": true,
     "titulo": "Cartilha NIC-BR: Proteção de Dados",
     "dataPostagem": "2026-04-17",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST04.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST04.md",
+    "caminhoArquivoMd": "data/posts/POST04.md",
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST04.md",
     "categorias":["Segurança da Informação", "Privacidade", "LGPD"]
   },
   {
     "id": "5",
+
+    "exibirNoSite": true,
     "titulo": "Cartilha NIC-BR: Vazamento de Dados",
     "dataPostagem": "2026-04-18",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST05.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST05.md",
+    "caminhoArquivoMd": "data/posts/POST05.md",
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST05.md",
     "categorias":["Segurança da Informação", "Privacidade", "Resposta a Incidentes"]
   },
   {
     "id": "6",
+
+    "exibirNoSite": true,
     "titulo": "Linguagens Mobile",
     "dataPostagem": "2026-04-04",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST06.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST06.md",
+    "caminhoArquivoMd": "data/posts/POST06.md",
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST06.md",
     "categorias":["Desenvolvimento Mobile", "Linguagens de Programação"]
   },
   {
     "id": "7",
+
+    "exibirNoSite": true,
     "titulo": "Tecnologias Mobile",
     "dataPostagem": "2026-04-05",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST07.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST07.md",
+    "caminhoArquivoMd": "data/posts/POST07.md",
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST07.md",
     "categorias":["Desenvolvimento Mobile", "Tecnologias", "PWA"]
   },
   {
     "id": "8",
+
+    "exibirNoSite": true,
     "titulo": "10 Heurísticas de Nielsen",
     "dataPostagem": "2026-04-29",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST08.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST08.md",
+    "caminhoArquivoMd": "data/posts/POST08.md",
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST08.md",
     "categorias":["UX", "Usabilidade", "Design de Interfaces"]
   },
   {
     "id": "9",
+
+    "exibirNoSite": true,
     "titulo": "O que são os 'hackers'?",
     "dataPostagem": "2026-02-19",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST09.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST09.md",
+    "caminhoArquivoMd": "data/posts/POST09.md",
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST09.md",
     "categorias":["Segurança da Informação", "Cibersegurança", "Inteligência Artificial"]
   },
   {
     "id": "10",
+
+    "exibirNoSite": true,
     "titulo": "Conceitos Git e Github",
     "dataPostagem": "2025-02-19",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST10.md",
+    "caminhoArquivoMd": "data/posts/POST10.md",
     "caminhoArquivoGithub":"https://github.com/najumattos/Estudos-Teoricos/blob/main/old/GitGithub.pdf",
     "categorias":["Git", "Controle de Versão"]
   },
   {
     "id": "11",
+
+    "exibirNoSite": true,
     "titulo": "Princípios SOLID",
     "dataPostagem": "2026-05-12",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST11.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST11.md",
+    "caminhoArquivoMd": "data/posts/POST11.md",
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST11.md",
     "categorias":["Engenharia de Software", "Boas Práticas", "SOLID"]
    },
    {
      "id": "12",
+
+     "exibirNoSite": true,
     "titulo": "Mapeando a Rede: Protocolos e Camadas do Modelo OSI",
     "dataPostagem": "2026-05-01",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST12.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST12.md",
+    "caminhoArquivoMd": "data/posts/POST12.md",
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST12.md",
     "categorias":["Redes de Computadores", "Protocolos", "Modelo OSI"]
    },
    {
      "id": "13",
+
+     "exibirNoSite": true,
     "titulo": "Métodos Ágeis",
     "dataPostagem": "2025-05-01",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST13.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST13.md",
+    "caminhoArquivoMd": "data/posts/POST13.md",
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST13.md",
     "categorias":["Metodologias Ágeis", "Scrum", "Gestão de Projetos"]
    },
    {
     "id": "14",
+
+    "exibirNoSite": true,
     "titulo": "Tratamento de Erros e Exceções",
     "dataPostagem": "2026-05-29",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST14.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST14.md",
+    "caminhoArquivoMd": "data/posts/POST14.md",
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST14.md",
     "categorias":["Programação", "Tratamento de Erros", "Boas Práticas"]
    },
    {
     "id": "15",
+
+    "exibirNoSite": true,
     "titulo": "CI — Continuous Integration (Integração Contínua)",
     "dataPostagem": "2026-06-02",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST15.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST15.md",
+    "caminhoArquivoMd": "data/posts/POST15.md",
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST15.md",
     "categorias":["DevOps", "Integração Contínua", "Testes de Software"]
    },
    {
     "id": "16",
+
+    "exibirNoSite": true,
     "titulo": "M1: Fundamentos da Inteligência Artificial",
     "dataPostagem": "2026-07-25",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST16.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST16.md",
+    "caminhoArquivoMd": "data/posts/POST16.md",
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST16.md",
     "categorias":["Inteligência Artificial", "Fundamentos de IA"]
    },
    {
     "id": "17",
+
+    "exibirNoSite": true,
     "titulo": "M2: Como a Inteligência Artificial Aprende",
     "dataPostagem": "2026-07-26",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST17.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST17.md",
+    "caminhoArquivoMd": "data/posts/POST17.md",
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST17.md",
     "categorias":["Inteligência Artificial", "Machine Learning", "Aprendizado de Máquina"]
    },
    {
     "id": "18",
+
+    "exibirNoSite": true,
     "titulo": "Pensamento Computacional",
     "dataPostagem": "2026-08-02",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST18.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST18.md",
+    "caminhoArquivoMd": "data/posts/POST18.md",
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST18.md",
     "categorias":["Pensamento Computacional", "Resolução de Problemas", "Inteligência Artificial"]
    },
    {
     "id": "19",
+
+    "exibirNoSite": true,
     "titulo": "Competências Profissionais na Era da IA",
     "dataPostagem": "2026-08-23",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST19.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST19.md",
+    "caminhoArquivoMd": "data/posts/POST19.md",
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST19.md",
     "categorias":["Inteligência Artificial", "Carreira", "Mercado de Trabalho"]
    },
    {
     "id": "20",
+
+    "exibirNoSite": true,
     "titulo": "O Desenvolvimento do Pensamento Algorítmico no Futuro da Engenharia de Software",
     "dataPostagem": "2026-10-09",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "posts/POST20.md",
-    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/posts/POST20.md",
+    "caminhoArquivoMd": "data/posts/POST20.md",
+    "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/posts/POST20.md",
     "categorias":["Pensamento Algorítmico", "Engenharia de Software", "Inteligência Artificial"]
    }
 ]

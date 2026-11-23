@@ -14,6 +14,17 @@ Este projeto nasceu da necessidade de escalar meu repositório de estudos. O que
 * remark-gfm 4.0.1 - Markdown com tabelas e strikethrough;
 * remark-footnotes 4.0.1 - Suporte a footnotes em Markdown.
 
+## Funcionalidades
+
+- **Navegação:** aplicação de página única com rotas para artigos, livros, sobre e contato. O menu se adapta a telas menores e pode ser fechado com Escape ou clicando fora dele.
+- **Artigos:** exibe os artigos marcados como visíveis em `public/data/posts.json`. Ao selecionar um artigo, carrega o arquivo indicado em `caminhoArquivoMd` e apresenta título, autor, data e link do GitHub.
+- **Leitura de Markdown:** os artigos aceitam tabelas e recursos GFM, notas de rodapé, destaque de sintaxe em blocos de código e diagramas Mermaid.
+- **Livros:** `public/data/livros.json` contém registros associados ao campo `livro`. A página mostra cada nome de livro uma vez; ao selecioná-lo, lista os registros relacionados. Cada registro pode ser aberto para ler seu arquivo Markdown.
+- **Visibilidade:** os registros de `posts.json` e `livros.json` usam o campo booleano `exibirNoSite`. Com `true`, aparecem nas listas; com `false`, ficam ocultos.
+- **Sobre:** apresenta este README renderizado como Markdown.
+- **Contato:** exibe o cabeçalho de currículo e as informações de contato do componente `HeaderCV`.
+- **Rolagem:** as páginas de leitura de artigos e arquivos Markdown dos livros oferecem um botão para voltar ao topo.
+
 ## [saiba-mais]
 
 [saiba-mais]: https://www.linkedin.com/feed/update/urn:li:activity:7457837142577340416/
