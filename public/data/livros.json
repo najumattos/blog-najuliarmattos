@@ -1,12 +1,22 @@
 [  
     {
-    "id": "",
-    "exibirNoSite": false,
-    "titulo": "",
-    "dataPostagem": "2026-05-06",
+    "id": "0101",
+    "exibirNoSite": true,
+    "titulo": "Introdução Padrões de Projeto",
+    "dataPostagem": "2026-12-02",
     "autor": "Ana Julia Reis de Mattos",
-    "caminhoArquivoMd": "data/livros/.md",
-    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/livros/.md",
-    "livro": ""
+    "caminhoArquivoMd": "data/livros/PadroesDeProjeto/01Capitulo-Intro.md",
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/livros/PadroesDeProjeto/01Capitulo-Intro.md",
+    "livro": " “Padrões de Projetos — Soluções Reutilizáveis”, de Erich Gamma, Ralph Johnson e outros"
+  },
+      {
+    "id": "01011",
+    "exibirNoSite": true,
+    "titulo": "Organização dos Padrões de Projeto",
+    "dataPostagem": "2026-12-02",
+    "autor": "Ana Julia Reis de Mattos",
+    "caminhoArquivoMd": "data/livros/PadroesDeProjeto/011Capitulo-Padroes.md",
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/livros/PadroesDeProjeto/011Capitulo-Padroes.md",
+    "livro": " “Padrões de Projetos — Soluções Reutilizáveis”, de Erich Gamma, Ralph Johnson e outros"
   }
 ]
