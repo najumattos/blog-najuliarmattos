@@ -2,7 +2,7 @@
     {
     "id": "0101",
     "exibirNoSite": true,
-    "titulo": "Introdução Padrões de Projeto",
+    "titulo": "Capitulo 1 — Introdução Padrões de Projeto",
     "dataPostagem": "2026-12-02",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "data/livros/PadroesDeProjeto/01Capitulo-Intro.md",
@@ -12,11 +12,21 @@
       {
     "id": "01011",
     "exibirNoSite": true,
-    "titulo": "Organização dos Padrões de Projeto",
+    "titulo": "Capitulo 1 — Organização dos Padrões de Projeto",
     "dataPostagem": "2026-12-02",
     "autor": "Ana Julia Reis de Mattos",
     "caminhoArquivoMd": "data/livros/PadroesDeProjeto/011Capitulo-Padroes.md",
     "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/livros/PadroesDeProjeto/011Capitulo-Padroes.md",
+    "livro": " “Padrões de Projetos — Soluções Reutilizáveis”, de Erich Gamma, Ralph Johnson e outros"
+  },
+      {
+    "id": "0201",
+    "exibirNoSite": true,
+    "titulo": "Capítulo 2 — Um estudo de caso: projetando um editor de documentos",
+    "dataPostagem": "2026-12-03",
+    "autor": "Ana Julia Reis de Mattos",
+    "caminhoArquivoMd": "data/livros/PadroesDeProjeto/02Capitulo-EstudoDeCaso.md",
+    "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/livros/PadroesDeProjeto/02Capitulo-EstudoDeCaso.md",
     "livro": " “Padrões de Projetos — Soluções Reutilizáveis”, de Erich Gamma, Ralph Johnson e outros"
   }
 ]
