@@ -28,5 +28,15 @@
     "caminhoArquivoMd": "data/livros/PadroesDeProjeto/02Capitulo-EstudoDeCaso.md",
     "caminhoArquivoGithub":"https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/livros/PadroesDeProjeto/02Capitulo-EstudoDeCaso.md",
     "livro": " “Padrões de Projetos — Soluções Reutilizáveis”, de Erich Gamma, Ralph Johnson e outros"
-  }
+  },
+    {
+        "id": "0301",
+        "exibirNoSite": true,
+        "titulo": "Cap\u00edtulo 3 \u2014 Padr\u00f5es de cria\u00e7\u00e3o",
+        "dataPostagem": "2026-12-15",
+        "autor": "Ana Julia Reis de Mattos",
+        "caminhoArquivoMd": "data/livros/PadroesDeProjeto/03Capitulo-PadroesDeCriacao.md",
+        "caminhoArquivoGithub": "https://github.com/najumattos/blog-najuliarmattos/blob/main/public/data/livros/PadroesDeProjeto/03Capitulo-PadroesDeCriacao.md",
+        "livro": "\u201cPadr\u00f5es de Projetos \u2014 Solu\u00e7\u00f5es Reutiliz\u00e1veis\u201d, de Erich Gamma, Ralph Johnson e outros"
+    }
 ]
