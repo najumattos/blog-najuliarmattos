@@ -4,6 +4,15 @@ Os padrões de criação abstraem a instanciação para que o sistema dependa me
 
 **Eles se tornam especialmente úteis conforme o sistema passa a combinar objetos para formar comportamentos mais complexos**, em vez de depender de um conjunto fixo de comportamentos herdados. **Em comum, esses padrões encapsulam quais classes concretas são usadas e escondem como suas instâncias são criadas e compostas.** Com isso, **dão flexibilidade sobre o que é criado, quem cria, como e quando;** a configuração pode ocorrer em tempo de compilação ou durante a execução.
 
+
+## Segundo o livro, são cinco padrões de criação:
+
+- Abstract Factory (Fábrica Abstrata)
+- Builder (Construtor)
+- Factory Method (Método de Fabricação)
+- Prototype (Protótipo)
+- Singleton (Instância Única)
+
 Os padrões de criação podem se complementar ou competir entre si. Por isso, é recomendável estudá-los juntos, comparando suas semelhanças e diferenças por meio de um exemplo comum: o livro trás a construção de um labirinto para um jogo.
 
 ## Exemplo do labirinto
